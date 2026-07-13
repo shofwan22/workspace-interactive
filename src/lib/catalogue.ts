@@ -245,3 +245,108 @@ export function getBulkDiscount(itemCount: number): number {
   if (itemCount >= 3) return 0.05;
   return 0;
 }
+
+// ─── Add-On Lifestyle Items ──────────────────────────────────────
+
+import type { AddOnItem } from "@/types/workspace";
+
+export const ADDONS: AddOnItem[] = [
+  // Canvas-level
+  {
+    id: "plant",
+    name: "Tropical Plant",
+    emoji: "🌿",
+    description: "A lush tropical plant to bring Bali vibes to your desk",
+    zone: "canvas",
+    pricePerDay: 10,
+    pricePerWeek: 50,
+    pricePerMonth: 150,
+  },
+  // Coffee Station
+  {
+    id: "coffee-machine",
+    name: "Espresso Machine",
+    emoji: "☕",
+    description: "Bean-to-cup espresso machine, daily fresh beans included",
+    zone: "coffee",
+    pricePerDay: 60,
+    pricePerWeek: 320,
+    pricePerMonth: 950,
+  },
+  {
+    id: "smoothie-blender",
+    name: "Smoothie Blender",
+    emoji: "🧃",
+    description: "High-power blender, perfect for tropical fruit smoothies",
+    zone: "coffee",
+    pricePerDay: 30,
+    pricePerWeek: 160,
+    pricePerMonth: 480,
+  },
+  // Outdoor Gear
+  {
+    id: "surfboard",
+    name: "Surfboard",
+    emoji: "🏄",
+    description: "7ft mid-length board, ideal for Canggu or Seminyak breaks",
+    zone: "outdoor",
+    pricePerDay: 80,
+    pricePerWeek: 420,
+    pricePerMonth: 1200,
+  },
+  {
+    id: "motorcycle",
+    name: "Scooter / Motorbike",
+    emoji: "🛵",
+    description: "125cc automatic scooter, helmet included, full insurance",
+    zone: "outdoor",
+    pricePerDay: 70,
+    pricePerWeek: 380,
+    pricePerMonth: 1100,
+  },
+  // Relax Zone
+  {
+    id: "bean-bag",
+    name: "Giant Bean Bag",
+    emoji: "🛋️",
+    description: "Oversized lounger, waterproof cover, perfect for villa gardens",
+    zone: "relax",
+    pricePerDay: 35,
+    pricePerWeek: 180,
+    pricePerMonth: 550,
+  },
+  {
+    id: "yoga-mat",
+    name: "Yoga Mat + Block Set",
+    emoji: "🧘",
+    description: "Premium 6mm mat, 2 blocks, strap — Bali morning sessions ready",
+    zone: "relax",
+    pricePerDay: 15,
+    pricePerWeek: 75,
+    pricePerMonth: 200,
+  },
+  // Garage Space
+  {
+    id: "tool-shelf",
+    name: "Tool Shelf & Organizer",
+    emoji: "🔧",
+    description: "Wall-mounted organizer with full tool set for makers & tinkerers",
+    zone: "garage",
+    pricePerDay: 40,
+    pricePerWeek: 210,
+    pricePerMonth: 650,
+  },
+  {
+    id: "storage-box",
+    name: "Heavy Duty Storage Box",
+    emoji: "📦",
+    description: "60L weatherproof storage, lockable, great for gear-heavy nomads",
+    zone: "garage",
+    pricePerDay: 20,
+    pricePerWeek: 100,
+    pricePerMonth: 300,
+  },
+];
+
+export const ADDON_MAP = Object.fromEntries(ADDONS.map((a) => [a.id, a]));
+

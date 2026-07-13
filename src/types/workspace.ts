@@ -73,3 +73,35 @@ export interface PricingSummary {
   total: number;
   duration: RentalDuration;
 }
+
+// ─── Add-On Lifestyle Items ───────────────────────────────────────
+
+export type AddOnZone = "coffee" | "outdoor" | "relax" | "garage";
+
+export type AddOnId =
+  // Canvas add-ons (visible directly in the workspace scene)
+  | "plant"
+  // Coffee Station
+  | "coffee-machine"
+  | "smoothie-blender"
+  // Outdoor Gear
+  | "surfboard"
+  | "motorcycle"
+  // Relax Zone
+  | "bean-bag"
+  | "yoga-mat"
+  // Garage Space
+  | "tool-shelf"
+  | "storage-box";
+
+export interface AddOnItem {
+  id: AddOnId;
+  name: string;
+  emoji: string;
+  description: string;
+  zone: AddOnZone | "canvas";
+  pricePerDay: number;
+  pricePerWeek: number;
+  pricePerMonth: number;
+}
+
