@@ -1,0 +1,75 @@
+/**
+ * Global type definitions for the monis.rent Workspace Designer
+ */
+
+// ─── Equipment Types ──────────────────────────────────────────────
+
+export type DeskVariant = "standing" | "standard" | "l-shaped" | null;
+export type ChairVariant = "ergonomic" | "gaming" | "stool" | null;
+
+export type AccessoryId =
+  | "monitor-27"
+  | "monitor-32"
+  | "monitor-ultrawide"
+  | "keyboard-mechanical"
+  | "keyboard-wireless"
+  | "mouse-vertical"
+  | "mouse-trackpad"
+  | "webcam-4k"
+  | "mic-condenser"
+  | "ring-light"
+  | "laptop-stand"
+  | "cable-management"
+  | "desk-mat"
+  | "usb-hub";
+
+// ─── Item Catalogue ───────────────────────────────────────────────
+
+export interface CatalogueItem {
+  id: string;
+  name: string;
+  description: string;
+  pricePerDay: number;
+  pricePerWeek: number;
+  pricePerMonth: number;
+  category: "desk" | "chair" | "accessory";
+  emoji: string;
+  tag?: "popular" | "new" | "pro";
+}
+
+// ─── Workspace State ──────────────────────────────────────────────
+
+export interface WorkspaceState {
+  desk: DeskVariant;
+  chair: ChairVariant;
+  accessories: Set<AccessoryId>;
+}
+
+// ─── Rental Duration ──────────────────────────────────────────────
+
+export type RentalDuration = "day" | "week" | "month";
+
+export interface RentalPeriod {
+  duration: RentalDuration;
+  label: string;
+  multiplier: number; // multiplied against base daily rate
+}
+
+// ─── Pricing ─────────────────────────────────────────────────────
+
+export interface LineItem {
+  id: string;
+  name: string;
+  emoji: string;
+  unitPrice: number;
+  total: number;
+}
+
+export interface PricingSummary {
+  items: LineItem[];
+  subtotal: number;
+  discount: number;
+  discountLabel: string;
+  total: number;
+  duration: RentalDuration;
+}
