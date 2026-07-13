@@ -1,6 +1,7 @@
 "use client";
 
 import { useWorkspace } from "@/contexts/WorkspaceContext";
+import Image from "next/image";
 
 export default function AppHeader() {
   const { totalItemCount, clearAll } = useWorkspace();
@@ -18,39 +19,14 @@ export default function AppHeader() {
     >
       {/* ── Left: Brand ─────────────────────────────────────────── */}
       <div className="flex items-center gap-2.5">
-        {/* Logo mark — emerald leaf accent */}
-        <div
-          className="flex items-center justify-center rounded-lg shrink-0"
-          style={{
-            width: "30px",
-            height: "30px",
-            background: "var(--accent-primary)",
-            boxShadow: "0 0 0 1px rgba(5,150,105,0.3), 0 2px 8px rgba(5,150,105,0.2)",
-          }}
-        >
-          <span
-            className="font-bold text-white"
-            style={{ fontSize: "13px", fontFamily: "var(--font-mono)" }}
-          >
-            M
-          </span>
-        </div>
-
-        {/* Brand text */}
-        <div className="flex flex-col" style={{ gap: "1px" }}>
-          <span
-            className="font-bold leading-none tracking-tight"
-            style={{ fontSize: "14px", color: "var(--text-primary)" }}
-          >
-            monis<span className="gradient-text-violet">.rent</span>
-          </span>
-          <span
-            className="section-label leading-none"
-            style={{ fontSize: "9px" }}
-          >
-            Workspace Designer
-          </span>
-        </div>
+        <Image
+          priority
+          alt="Monis.rent Logo"
+          src="/monis.svg"
+          width={100}
+          height={100}
+          className="w-24 h-auto"
+        />
       </div>
 
       {/* ── Center: Tagline ──────────────────────────────────────── */}
