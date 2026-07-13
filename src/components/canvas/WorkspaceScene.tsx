@@ -241,12 +241,11 @@ export default function WorkspaceScene() {
         {/* ── DESK GROUP ─────────────────────────────────────────── */}
         <div
           className={cn(
-            "absolute transition-all duration-500",
-            hasDesk ? "opacity-100 translate-y-0 scale-100" : "opacity-0 translate-y-8 scale-95 pointer-events-none"
+            "absolute transition-all duration-500 z-10 top-[28%] sm:top-[34%]",
+            hasDesk ? "opacity-100 translate-y-0 scale-[0.88] sm:scale-100" : "opacity-0 translate-y-8 scale-95 pointer-events-none"
           )}
           style={{
             left: 0, right: 0,
-            top: "38%",
             transitionTimingFunction: "cubic-bezier(0.34, 1.56, 0.64, 1)",
           }}
         >
@@ -648,11 +647,10 @@ export default function WorkspaceScene() {
         {/* ── CHAIR GROUP ────────────────────────────────────────── */}
         <div
           className={cn(
-            "absolute flex flex-col items-center transition-all duration-500",
-            hasChair ? "opacity-100 translate-y-0 scale-100" : "opacity-0 translate-y-8 scale-95 pointer-events-none"
+            "absolute flex flex-col items-center transition-all duration-500 z-0 top-[60%] sm:top-[66%] left-[26%] right-[26%] sm:left-[32%] sm:right-[32%]",
+            hasChair ? "opacity-100 translate-y-0 scale-[0.82] sm:scale-100" : "opacity-0 translate-y-8 scale-95 pointer-events-none"
           )}
           style={{
-            left: "32%", right: "32%", top: "72%",
             transitionTimingFunction: "cubic-bezier(0.34, 1.56, 0.64, 1)",
           }}
         >

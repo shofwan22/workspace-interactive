@@ -36,9 +36,9 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${plusJakarta.variable} ${spaceGrotesk.variable} h-full antialiased`}
+      className={`${plusJakarta.variable} ${spaceGrotesk.variable} min-h-screen lg:h-full antialiased`}
     >
-      <body className="h-full overflow-hidden bg-brand-900 text-text-primary font-sans">
+      <body className="min-h-screen lg:h-full lg:overflow-hidden bg-brand-900 text-text-primary font-sans">
         {children}
       </body>
     </html>

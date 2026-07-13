@@ -151,9 +151,8 @@ export default function WorkspaceCanvas() {
         {/* ── Bottom inline quick-adds ── */}
         {hasDesk && (
           <div
-            className="absolute flex items-center"
+            className="absolute flex items-center bottom-3 sm:bottom-6"
             style={{
-              bottom: "24px",
               left: "50%",
               transform: "translateX(-50%)",
               gap: "8px",
@@ -220,15 +219,15 @@ export default function WorkspaceCanvas() {
 
       {/* ── Status Bar ─────────────────────────────────────────── */}
       <div
-        className="shrink-0 mx-4 mb-4 rounded-xl flex items-center justify-between"
+        className="shrink-0 mx-4 mb-4 rounded-xl flex flex-col sm:flex-row items-center justify-between gap-3 sm:gap-0"
         style={{
-          padding: "14px 20px",
+          padding: "12px 18px",
           background: "#ffffff",
           border: "1px solid var(--brand-600)",
           boxShadow: "0 1px 3px rgba(0,0,0,0.04)",
         }}
       >
-        <div className="flex items-center" style={{ gap: "16px" }}>
+        <div className="flex items-center gap-4 sm:gap-6 flex-wrap justify-center">
           {[
             { label: "Desk",        val: state.desk  ? "✓" : "—", active: !!state.desk },
             { label: "Chair",       val: state.chair ? "✓" : "—", active: !!state.chair },
@@ -249,7 +248,7 @@ export default function WorkspaceCanvas() {
             </div>
           ))}
         </div>
-        <span style={{ fontSize: "10px", color: "var(--text-muted)", fontFamily: "var(--font-mono)" }}>
+        <span style={{ fontSize: "10px", color: "var(--text-muted)", fontFamily: "var(--font-mono)", textAlign: "center" }}>
           {state.desk && state.chair ? "🎉 Base setup ready!" : "Build your setup →"}
         </span>
       </div>

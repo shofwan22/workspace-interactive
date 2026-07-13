@@ -57,14 +57,14 @@ function AddOnCard({
         cursor: "pointer",
         transition: "all 0.18s ease",
         border: isAdded
-          ? `1px solid ${accent}40`
-          : "1px solid rgba(255,255,255,0.06)",
+          ? `1px solid ${accent}50`
+          : "1px solid var(--brand-600)",
         background: isAdded
           ? `${accent}09`
-          : "rgba(255,255,255,0.02)",
+          : "#ffffff",
         boxShadow: isAdded
           ? `0 0 0 1px ${accent}18 inset`
-          : "none",
+          : "0 1px 2px rgba(0,0,0,0.02)",
         position: "relative",
       }}
     >
@@ -103,8 +103,8 @@ function AddOnCard({
           justifyContent: "center",
           fontSize: "17px",
           flexShrink: 0,
-          background: isAdded ? `${accent}15` : "rgba(255,255,255,0.04)",
-          border: `1px solid ${isAdded ? accent + "25" : "rgba(255,255,255,0.07)"}`,
+          background: isAdded ? `${accent}15` : "rgba(0,0,0,0.03)",
+          border: `1px solid ${isAdded ? accent + "25" : "rgba(0,0,0,0.06)"}`,
           transition: "all 0.18s ease",
         }}
       >
@@ -172,11 +172,11 @@ function ZoneSection({ id, label, emoji, tagline, accent }: ZoneConfig) {
         padding: "16px",
         borderRadius: "14px",
         border: addedCount > 0
-          ? `1px solid ${accent}25`
-          : "1px solid rgba(255,255,255,0.06)",
+          ? `1px solid ${accent}40`
+          : "1px solid var(--brand-600)",
         background: addedCount > 0
-          ? `${accent}06`
-          : "var(--brand-700)",
+          ? `${accent}07`
+          : "#ffffff",
         transition: "border-color 0.25s ease, background 0.25s ease",
       }}
     >
@@ -240,7 +240,7 @@ function ZoneSection({ id, label, emoji, tagline, accent }: ZoneConfig) {
       </div>
 
       {/* Divider */}
-      <div style={{ height: "1px", background: "rgba(255,255,255,0.05)" }} />
+      <div style={{ height: "1px", background: "rgba(0,0,0,0.06)" }} />
 
       {/* Item list */}
       <div style={{ display: "flex", flexDirection: "column", gap: "6px" }}>
@@ -280,24 +280,18 @@ export default function AddOnZones() {
           padding: "16px 0 0",
         }}
       >
-        <div style={{ flex: 1, height: "1px", background: "rgba(255,255,255,0.05)" }} />
+        <div style={{ flex: 1, height: "1px", background: "rgba(0,0,0,0.06)" }} />
         <span
           className="section-label"
           style={{ flexShrink: 0 }}
         >
           ✨ Lifestyle Add-ons
         </span>
-        <div style={{ flex: 1, height: "1px", background: "rgba(255,255,255,0.05)" }} />
+        <div style={{ flex: 1, height: "1px", background: "rgba(0,0,0,0.06)" }} />
       </div>
 
       {/* 4-column zone grid */}
-      <div
-        style={{
-          display: "grid",
-          gridTemplateColumns: "repeat(2, 1fr)",
-          gap: "12px",
-        }}
-      >
+      <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-3">
         {ZONES.map((zone) => (
           <ZoneSection key={zone.id} {...zone} />
         ))}
