@@ -91,12 +91,12 @@ export default function CheckoutPanel() {
       </div>
 
       {/* Dynamic line-item list */}
-      <div className="flex-1 overflow-y-auto pr-1 flex flex-col gap-2.5">
+      <div className="flex-1 overflow-y-auto pr-1 flex flex-col gap-3.5">
         {hasItems ? (
           pricing.items.map((item) => (
             <div
               key={item.id}
-              className="flex items-center gap-2.5 p-2.5 rounded-lg border transition-all duration-200"
+              className="flex items-center gap-3.5 p-3.5 rounded-lg border transition-all duration-200"
               style={{
                 background: "var(--brand-700)",
                 borderColor: "var(--brand-600)",

@@ -19,7 +19,7 @@ export default function WorkspaceCanvas() {
   return (
     <div className="flex flex-col w-full h-full">
       {/* ── Heading ────────────────────────────────────────────── */}
-      <div style={{ padding: "22px 24px 14px", textAlign: "center", flexShrink: 0 }}>
+      <div style={{ padding: "32px 24px 20px", textAlign: "center", flexShrink: 0 }}>
         <h1
           style={{
             fontSize: "22px",
@@ -85,7 +85,7 @@ export default function WorkspaceCanvas() {
         </div>
 
         {/* ── Live Preview badge ── */}
-        <div className="absolute top-3 left-3" style={{ zIndex: 10 }}>
+        <div className="absolute" style={{ top: "24px", left: "24px", zIndex: 10 }}>
           <div
             className="flex items-center gap-1.5 rounded-md"
             style={{
@@ -114,10 +114,10 @@ export default function WorkspaceCanvas() {
           <div
             className="absolute flex flex-col"
             style={{
-              right: "10px",
+              right: "24px",
               top: "50%",
               transform: "translateY(-50%)",
-              gap: "7px",
+              gap: "8px",
               zIndex: 10,
             }}
           >
@@ -153,10 +153,10 @@ export default function WorkspaceCanvas() {
           <div
             className="absolute flex items-center"
             style={{
-              bottom: "12px",
+              bottom: "24px",
               left: "50%",
               transform: "translateX(-50%)",
-              gap: "6px",
+              gap: "8px",
               zIndex: 10,
             }}
           >
@@ -198,7 +198,7 @@ export default function WorkspaceCanvas() {
         {!hasDesk && (
           <div
             className="absolute flex justify-center"
-            style={{ bottom: "14px", left: 0, right: 0, zIndex: 10 }}
+            style={{ bottom: "24px", left: 0, right: 0, zIndex: 10 }}
           >
             <div
               className="flex items-center gap-2 rounded-lg"
@@ -220,9 +220,9 @@ export default function WorkspaceCanvas() {
 
       {/* ── Status Bar ─────────────────────────────────────────── */}
       <div
-        className="shrink-0 mx-4 mb-3 rounded-xl flex items-center justify-between"
+        className="shrink-0 mx-4 mb-4 rounded-xl flex items-center justify-between"
         style={{
-          padding: "8px 14px",
+          padding: "14px 20px",
           background: "#ffffff",
           border: "1px solid var(--brand-600)",
           boxShadow: "0 1px 3px rgba(0,0,0,0.04)",

@@ -18,7 +18,7 @@ function SelectorCard({ item, isActive, onSelect, badgeText }: SelectorCardProps
       onClick={onSelect}
       aria-pressed={isActive}
       className={cn(
-        "group flex items-start gap-3 w-full p-3 text-left rounded-xl transition-all duration-200 border cursor-pointer",
+        "group flex items-start gap-3.5 w-full p-4 text-left rounded-xl transition-all duration-200 border cursor-pointer",
         isActive
           ? "border-[var(--accent-primary)] bg-[rgba(5,150,105,0.04)] shadow-[0_2px_8px_rgba(5,150,105,0.05)]"
           : "border-[var(--brand-600)] bg-[#ffffff] hover:border-zinc-300 hover:bg-zinc-50"
@@ -122,7 +122,7 @@ export default function SidebarSelector() {
             <span className="text-[9px] text-[var(--text-muted)] font-mono ml-auto">(Pick 1)</span>
           </div>
 
-          <div className="flex flex-col gap-2">
+          <div className="flex flex-col gap-3">
             {DESKS.map((item) => (
               <SelectorCard
                 key={item.id}
@@ -145,7 +145,7 @@ export default function SidebarSelector() {
             <span className="text-[9px] text-[var(--text-muted)] font-mono ml-auto">(Pick 1)</span>
           </div>
 
-          <div className="flex flex-col gap-2">
+          <div className="flex flex-col gap-3">
             {CHAIRS.map((item) => (
               <SelectorCard
                 key={item.id}
@@ -168,7 +168,7 @@ export default function SidebarSelector() {
             <span className="text-[9px] text-[var(--text-muted)] font-mono ml-auto">(Toggle multiple)</span>
           </div>
 
-          <div className="flex flex-col gap-2">
+          <div className="flex flex-col gap-3">
             {ACCESSORIES.map((item) => (
               <SelectorCard
                 key={item.id}
